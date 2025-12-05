@@ -6,7 +6,7 @@ My goal is to combine hard logic with functional aesthetics. If I can analyze it
 
 ---
 
-I am a builder in the making. While my academic focus is on **Data Science** and **Software Engineering**, I have a professional background in **Graphic Design**. I believe that powerful code needs to be presented with clarity and style.
+I am a builder in the making. I have a professional background in **Graphic Design**. I believe that powerful code needs to be presented with clarity and style.
 
 Currently, I am deep-diving into the fundamentals of Computer Science:
 * **C Programming:** Mastering low-level logic, pointers, and memory management.
@@ -14,7 +14,7 @@ Currently, I am deep-diving into the fundamentals of Computer Science:
 * **Design:** Continuously curating my visual portfolio.
 
 I divide my time between the terminal and the canvas:
-* **Engineering:** C, Python, Java, VS Code.
+* **Engineering:** C, Python, VS Code.
 * **Creative:** Adobe Photoshop, Illustrator, Framer.
 
 I am always open to discussing code, data, or design.
